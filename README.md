@@ -83,21 +83,6 @@ under the exchangeability assumption.
 
 ---
 
-## Properties
-
-| Symbol | Full Name | Unit | Hidden dim | Layers |
-|--------|-----------|------|-----------|--------|
-| Tm | Melting Point | K | 128 | 5 |
-| Tb | Normal Boiling Point | K | 128 | 5 |
-| Tc | Critical Temperature | K | 64 | 3 |
-| Pc | Critical Pressure | MPa | 32 | 3 |
-| Vc | Critical Volume | m³/kmol | 64 | 3 |
-
-All models trained on DIPPR 801 data with 5-fold cross-validation.
-Intended for organic compounds within the DIPPR chemical space.
-
----
-
 ## Setup
 
 ### 1. Install dependencies
